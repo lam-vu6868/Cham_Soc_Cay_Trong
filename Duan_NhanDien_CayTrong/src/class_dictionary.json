@@ -1,0 +1,16 @@
+{
+  "0": {
+    "name": "Cà chua",
+    "description": "Cây cà chua cần độ ẩm ổn định, dễ bị nấm nếu quá ẩm.",
+    "threshold_humidity_min": 60,
+    "threshold_humidity_max": 70,
+    "mqtt_topic": "system/cachua"
+  },
+  "1": {
+    "name": "Lúa",
+    "description": "Cây lúa nước cần môi trường ngập nước hoặc độ ẩm rất cao.",
+    "threshold_humidity_min": 80,
+    "threshold_humidity_max": 90,
+    "mqtt_topic": "system/lua"
+  }
+}

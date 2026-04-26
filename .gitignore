@@ -1,0 +1,35 @@
+# --- Python rác ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# --- YOLO & AI rác ---
+# Không đẩy các file weights nặng hoặc file tạm của YOLO
+runs/train/
+runs/detect/
+# Giữ lại thư mục kết quả chính nhưng không đẩy các file weights trung gian
+runs/*/weights/last.pt
+*.pt
+
+# --- Dataset (Cực kỳ quan trọng) ---
+# Không đẩy 1000 ảnh lên GitHub vì sẽ bị giới hạn dung lượng và làm chậm máy
+data/dataset_roboflow/
+datasets/
+
+# --- IDE rác ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS rác ---
+.DS_Store
+Thumbs.db
+
+# --- Log & Config ---
+*.log
+.env

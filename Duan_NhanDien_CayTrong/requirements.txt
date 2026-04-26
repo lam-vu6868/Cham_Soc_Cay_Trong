@@ -1,0 +1,19 @@
+# --- Nhóm AI & Thị giác máy tính (Computer Vision) ---
+ultralytics         # Thư viện chính để chạy mô hình YOLOv8/v11 (Huấn luyện và Nhận diện)
+opencv-python       # Xử lý hình ảnh, mở Camera, vẽ khung và viết chữ lên ảnh/video
+torch               # Thư viện tính toán Tensor (Bộ não để chạy Deep Learning)
+torchvision         # Hỗ trợ xử lý dữ liệu hình ảnh cho PyTorch
+torchaudio          # Hỗ trợ xử lý âm thanh (có thể bỏ qua nếu chỉ làm về hình ảnh)
+
+# --- Nhóm Trực quan hóa & Xử lý số liệu ---
+matplotlib          # Vẽ biểu đồ đường, biểu đồ cột để xem độ chính xác (Accuracy) và Mất mát (Loss)
+pandas              # Xử lý dữ liệu dạng bảng (đọc file CSV kết quả sau khi train)
+numpy               # Tính toán ma trận và các con số toán học (hỗ trợ cho AI và Fuzzy)
+seaborn             # Vẽ biểu đồ nhiệt (Heatmap) cho Ma trận nhầm lẫn (Confusion Matrix) đẹp hơn
+
+# --- Nhóm Điều khiển thông minh & Giao tiếp ---
+scikit-fuzzy        # Xây dựng bộ điều khiển Logic mờ (Fuzzy Logic) để ra quyết định tẩm tưới
+paho-mqtt           # Kết nối và truyền dữ liệu lên Server/Dashboard qua giao thức MQTT
+
+# --- Công cụ bổ trợ ---
+tensorboard         # Xem biểu đồ quá trình học của AI trực tiếp theo thời gian thực trên trình duyệt
